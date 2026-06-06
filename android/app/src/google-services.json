@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743381516739",
+    "project_id": "fridgekeeper-eaca5",
+    "storage_bucket": "fridgekeeper-eaca5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743381516739:android:449e9a5a7184cee560fd76",
+        "android_client_info": {
+          "package_name": "com.example.fridge_keeper"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiRH1z-OHa-HlUIDm4JD93OD6-LVCzaPk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
